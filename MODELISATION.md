@@ -1,1 +1,1 @@
-A suivre
+Pour ce qui concerne la modélisation nous allons utiliser le diagramme de SWOT afin de lister les forces , les faiblesses , les opportunités et les menaces de ce site.
