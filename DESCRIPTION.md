@@ -3,4 +3,4 @@
 ### 2 Se renseigner sur les écoles de formations et les filières.
 ### 3 D'avoir des informations sur les concours et examens au Sénégal.
 ### 4 D'avoir des informations sur les entreprises et leurs activités
-### 5 Si possibles aussi nous allons y mettre un espace demandeur d'emploi/recruteur où le demandeur d'emploi pourra s'inscrire et y laisser son cv et le recruteur pourra consulter au besoin les profils qui l’intéresse
+### 5 Si possibles aussi nous allons y mettre un espace demandeur d'emploi/recruteur où le demandeur d'emploi pourra s'inscrire et y laisser son CV et le recruteur pourra consulter au besoin les profils qui l’intéresse
